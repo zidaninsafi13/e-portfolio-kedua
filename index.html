@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zidan Insafi | Cinematic E-Portfolio</title>
+
+  <!-- SEO & Meta Tags -->
+  <meta name="description"
+    content="Portofolio akademik PPG Zidan Insafi - Bukti otentik pembelajaran dengan sentuhan cinematic Banyuwangi." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Dancing+Script:wght@700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-glow"></div>
+  <div class="cursor-dot"></div>
+
+  <!-- Intro Screen Cinematic -->
+  <div id="intro-screen">
+    <div class="intro-bg">
+      <img loading="lazy" decoding="async" src="assets/Mentahan/Background.png" alt="Background">
+      <div class="intro-overlay"></div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="intro-top-bar">
+      <div class="intro-ppg">PPG-PRAJABATAN</div>
+      <div class="intro-welcome">Welcome To</div>
+      <div class="intro-year">2026</div>
+    </div>
+
+    <!-- Abstract Logo -->
+    <div class="intro-abstract-logo">
+      <div class="circle circle-1"></div>
+      <div class="circle circle-2"></div>
+    </div>
+
+    <!-- Middle Content -->
+    <div class="intro-middle">
+      <div class="intro-big-title">E-PORTFOLIO</div>
+      <img loading="lazy" decoding="async" src="assets/Mentahan/Saya.webp" alt="Zidan Insafi" class="intro-person">
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="intro-bottom-bar">
+      <div class="intro-uni">
+        <img src="assets/Mentahan/LogoKampus.webp" alt="Logo UNP">
+        <div class="uni-divider"></div>
+        <div class="uni-text">
+          <strong>Universitas Nusantara</strong>
+          <span>PGRI Kediri</span>
+        </div>
+      </div>
+
+      <div class="intro-profile-info">
+        <div class="profile-name">Zidan Insafi, S.Pd</div>
+        <div class="profile-quote">“Kamu Tidak Perlu Menjadi Luar Biasa Untuk Memulai, Tetapi Kamu Harus Memulai Untuk
+          Menjadi Luar Biasa”</div>
+      </div>
+    </div>
+
+    <!-- CTA Button -->
+    <button id="btn-lets-go" class="btn-premium magnetic-btn">
+      <span>LET'S GO</span> <i class="fas fa-arrow-right"></i>
+    </button>
+  </div>
+
+
+  <!-- ==========================================
+       NAVBAR
+       ========================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-brand-campus">
+        <img src="assets/Mentahan/LogoKampus.webp" alt="Logo UNP">
+        <div class="campus-text">
+          <span class="un">Universitas Nusantara</span>
+          <span class="pgri">PGRI Kediri</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home"><span>Home</span></a></li>
+        <li class="dropdown">
+          <a href="#profil"><span>Profil Mahasiswa</span> <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#tentang"><span>Biodata Diri</span></a></li>
+            <li><a href="#tentang"><span>Inspirasi & Tujuan</span></a></li>
+            <li><a href="#lptk"><span>Lokasi LPTK</span></a></li>
+            <li><a href="#keunikan"><span>Keunikan Daerah</span></a></li>
+            <li><a href="#kutipan"><span>Kutipan</span></a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#artefak"><span>Artefak</span> <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#siklus1"><span>Siklus 1</span></a></li>
+            <li><a href="#siklus2"><span>Siklus 2</span></a></li>
+            <li><a href="#siklus3"><span>Siklus 3</span></a></li>
+          </ul>
+        </li>
+        <li><a href="#lampiran"><span>Lampiran</span></a></li>
+        <li><a href="#model-guru"><span>Model Guru</span></a></li>
+        <li><a href="#penutup"><span>Penutup</span></a></li>
+      </ul>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       HERO SLIDER (HOME)
+       ========================================== -->
+  <section class="hero-slider" id="home">
+    <div class="list">
+      <!-- Item 1: Profil Mahasiswa -->
+      <div class="item">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=2000" alt="Profil Mahasiswa">
+        <div class="content">
+          <div class="author">E-PORTOFOLIO</div>
+          <div class="title">PROFIL SAYA</div>
+          <div class="topic">MAHASISWA PPG</div>
+          <div class="des">
+            Mengenal lebih dekat perjalanan akademik, inspirasi, dan dedikasi saya dalam memajukan dunia pendidikan di
+            masa depan.
+          </div>
+          <div class="buttons">
+            <button onclick="smoothScrollTo('#tentang')">TENTANG SAYA</button>
+            <button onclick="smoothScrollTo('#keunikan')">KEUNIKAN DAERAH</button>
+            <button onclick="smoothScrollTo('#lptk')">LOKASI LPTK</button>
+          </div>
+        </div>
+      </div>
+      <!-- Item 2: Artefak -->
+      <div class="item">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2000" alt="Artefak">
+        <div class="content">
+          <div class="author">E-PORTOFOLIO</div>
+          <div class="title">ARTEFAK</div>
+          <div class="topic">HASIL BELAJAR</div>
+          <div class="des">
+            Kumpulan modul ajar, dokumentasi kegiatan, dan analisis pembelajaran secara komprehensif selama masa studi
+            PPG.
+          </div>
+          <div class="buttons">
+            <button onclick="smoothScrollTo('#siklus1')">SIKLUS 1</button>
+            <button onclick="smoothScrollTo('#siklus2')">SIKLUS 2</button>
+            <button onclick="smoothScrollTo('#siklus3')">SIKLUS 3</button>
+          </div>
+        </div>
+      </div>
+      <!-- Item 3: Lampiran -->
+      <div class="item">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?q=80&w=2000" alt="Lampiran">
+        <div class="content">
+          <div class="author">E-PORTOFOLIO</div>
+          <div class="title">LAMPIRAN</div>
+          <div class="topic">DOKUMEN PENDUKUNG</div>
+          <div class="des">
+            Penilaian dari guru pamong dan dokumen otentik pendukung lainnya sebagai bukti komitmen dan pencapaian
+            akademik saya.
+          </div>
+          <div class="buttons">
+            <button onclick="smoothScrollTo('#lampiran')">LIHAT LAMPIRAN</button>
+          </div>
+        </div>
+      </div>
+      <!-- Item 4: Model Guru -->
+      <div class="item">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=2000" alt="Model Guru">
+        <div class="content">
+          <div class="author">E-PORTOFOLIO</div>
+          <div class="title">MODEL GURU</div>
+          <div class="topic">VISI KE DEPAN</div>
+          <div class="des">
+            Cita-cita dan pandangan saya tentang sosok guru profesional yang ideal, inspiratif, dan berdedikasi tinggi
+            di masa depan.
+          </div>
+          <div class="buttons">
+            <button onclick="smoothScrollTo('#model-guru')">VISI GURU</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="thumbnail">
+      <div class="item">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=500" alt="Thumbnail profil mahasiswa">
+        <div class="content">
+          <div class="title">Profil Saya</div>
+          <div class="description">Mahasiswa PPG</div>
+        </div>
+      </div>
+      <div class="item">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?q=80&w=500" alt="Thumbnail artefak pembelajaran">
+        <div class="content">
+          <div class="title">Artefak</div>
+          <div class="description">Hasil Belajar</div>
+        </div>
+      </div>
+      <div class="item">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?q=80&w=500" alt="Thumbnail lampiran dokumen">
+        <div class="content">
+          <div class="title">Lampiran</div>
+          <div class="description">Dokumen Pendukung</div>
+        </div>
+      </div>
+      <div class="item">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=500" alt="Thumbnail model guru">
+        <div class="content">
+          <div class="title">Model Guru</div>
+          <div class="description">Visi Ke Depan</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="arrows">
+      <button id="prev"><i class="fas fa-chevron-left"></i></button>
+      <button id="next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="time"></div>
+  </section>
+
+  <!-- ==========================================
+       PROFIL MAHASISWA SECTION
+       ========================================== -->
+  <section class="profil-mahasiswa" id="profil">
+    <div class="container">
+
+      <!-- Combined Profile Overview -->
+      <div class="profile-sub-section" id="tentang">
+        <div class="profile-grid">
+
+          <!-- Left: Photo -->
+          <div class="profile-dashboard-premium">
+            <div class="profile-dashboard-inner">
+              <!-- Left Side: Profile Identity Card -->
+              <div class="profile-id-card" data-aos="fade-right">
+                <div class="profile-img-container">
+                  <div class="profile-img-border-animate">
+                    <img loading="lazy" decoding="async" src="assets/images/fotopribadi/FotoBaruSaya.jpeg" alt="Zidan Insafi">
+                  </div>
+                  <div class="status-badge">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>MAHASISWA PPG</span>
+                  </div>
+                </div>
+                <div class="profile-social-quick">
+                  <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Zidan Insafi"><i class="fab fa-instagram"></i></a>
+                  <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Zidan Insafi"><i class="fab fa-linkedin"></i></a>
+                  <a href="mailto:zidan.insafi@example.com" aria-label="Kirim email ke Zidan Insafi"><i class="fas fa-envelope"></i></a>
+                </div>
+                <div class="profile-footer-tag">
+                  <p><i class="fas fa-map-marker-alt"></i> Kediri &bull; Banyuwangi</p>
+                  <div class="signature-text">Zidan Insafi</div>
+                </div>
+              </div>
+
+              <!-- Right Side: Detailed Info -->
+              <div class="profile-info-premium" data-aos="fade-left">
+                <div class="info-header">
+                  <span class="info-label-top">PROFIL MAHASISWA</span>
+                  <h1 class="info-name">Zidan Insafi, <span>S.Pd</span></h1>
+                  <div class="info-divider"></div>
+                </div>
+
+                <!-- Info Tiles Grid -->
+                <div class="info-tiles-grid">
+                  <div class="info-tile">
+                    <i class="fas fa-id-card"></i>
+                    <div class="tile-text">
+                      <span class="tile-label">NIM</span>
+                      <span class="tile-value">2625030096</span>
+                    </div>
+                  </div>
+                  <div class="info-tile">
+                    <i class="fas fa-calendar-day"></i>
+                    <div class="tile-text">
+                      <span class="tile-label">TTL</span>
+                      <span class="tile-value">Banyuwangi, 20/08/2003</span>
+                    </div>
+                  </div>
+                  <div class="info-tile">
+                    <i class="fas fa-book-open"></i>
+                    <div class="tile-text">
+                      <span class="tile-label">PROGRAM STUDI</span>
+                      <span class="tile-value">PJOK (PPG)</span>
+                    </div>
+                  </div>
+                  <div class="info-tile">
+                    <i class="fas fa-university"></i>
+                    <div class="tile-text">
+                      <span class="tile-label">INSTITUSI</span>
+                      <span class="tile-value">UNP PGRI KEDIRI</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="info-bio-box">
+                  <p>
+                    <strong>Tentang Saya:</strong> Saya adalah seorang pekerja keras yang pantang menyerah dan selalu
+                    percaya bahwa keberhasilan adalah buah dari sebuah proses yang panjang. Bagi saya, <strong>tidak ada
+                      manusia yang bodoh di dunia ini, yang ada hanyalah manusia yang malas</strong>. Dengan prinsip
+                    ini, saya berkomitmen untuk terus bertumbuh dan menginspirasi setiap individu untuk menaklukkan
+                    batas diri mereka.
+                  </p>
+                </div>
+
+                <div class="profile-quote-premium" id="kutipan">
+                  <p>"Pendidikan adalah jembatan untuk melestarikan tradisi sekaligus menyongsong masa depan."</p>
+                  <span class="quote-author">— FILOSOFI BELAJAR</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lokasi LPTK Section -->
+      <div class="lptk-section lptk-section-spaced" id="lptk" data-aos="fade-up">
+        <div class="lptk-card">
+          <div class="lptk-bg">
+            <img loading="lazy" decoding="async" src="assets/images/backgrounds/KampusUNP.webp" alt="Campus Background">
+            <div class="lptk-overlay"></div>
+          </div>
+          <div class="lptk-content">
+            <div class="lptk-left">
+              <a href="https://www.google.com/maps/search/?api=1&query=Universitas+Nusantara+PGRI+Kediri"
+                target="_blank" rel="noopener noreferrer" class="maps-preview">
+                <div class="maps-img">
+                  <img loading="lazy" decoding="async" src="assets/images/backgrounds/MapsUnp.webp" alt="Google Maps Kediri" class="maps-image">
+                  <div class="maps-overlay">
+                    <i class="fas fa-map-location-dot"></i>
+                    <span>BUKA GOOGLE MAPS</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="lptk-right">
+              <div class="lptk-header">
+                <span class="lptk-label">KAMPUS LPTK</span>
+                <h2 class="lptk-title">UNIVERSITAS NUSANTARA <br> <span class="highlight">PGRI KEDIRI</span></h2>
+              </div>
+              <div class="lptk-info">
+                <p><i class="fas fa-location-dot"></i> Jl. Ahmad Dahlan No. 76, Mojoroto, Kediri, Jawa Timur</p>
+                <a href="https://unpkediri.ac.id" target="_blank" rel="noopener noreferrer" class="btn-lptk-link">Kunjungi Website <i
+                    class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Keunikan Daerah (Cinematic Narrative) -->
+      <div class="profile-sub-section profile-sub-section-spaced" id="keunikan">
+        <div class="section-header small keunikan-section-header" data-aos="fade-up">
+          <h2 class="keunikan-title">Keunikan Daerah</h2>
+          <p class="keunikan-intro">
+            "Banyuwangi bukan hanya daerah asal saya, tetapi juga sumber nilai, budaya, dan semangat yang membentuk cara
+            pandang saya sebagai calon pendidik."
+          </p>
+        </div>
+
+        <div class="keunikan-showcase" data-live-doc data-aos="fade-up">
+          <article class="keunikan-cover-frame">
+            <img loading="lazy" decoding="async" src="assets/images/backgrounds/KawahIjen.webp" alt="Sampul keunikan Banyuwangi">
+            <div class="keunikan-cover-shade"></div>
+            <div class="keunikan-cover-content">
+              <span>Banyuwangi The Sunrise of Java</span>
+              <h3>Tanah Budaya, Alam, dan Ketangguhan</h3>
+              <p>Banyuwangi tumbuh sebagai ruang belajar hidup: dari api biru Ijen, tarian Gandrung, sampai kokohnya
+                Watu Dodol. Semua menghadirkan nilai disiplin, keberanian, kebersamaan, dan cinta budaya yang saya bawa
+                dalam perjalanan menjadi pendidik.</p>
+            </div>
+          </article>
+
+          <div class="keunikan-divider" aria-hidden="true">
+            <span class="divider-node active">01</span>
+            <span class="divider-orb"></span>
+            <span class="divider-node">02</span>
+            <span class="divider-node">03</span>
+          </div>
+
+          <div class="keunikan-reel-panel">
+            <div class="keunikan-reel-track">
+              <article class="doc-reel-card keunikan-slide-card active">
+                <img loading="lazy" decoding="async" src="assets/images/banyuwangi/KawahIjen.webp" alt="Kawah Ijen">
+                <div>
+                  <span>ALAM & TANGGUH</span>
+                  <h3>Kawah Ijen</h3>
+                  <p>Kawah Ijen adalah wajah alam Banyuwangi yang kuat: blue fire, danau asam, serta kisah para penambang
+                    belerang mengajarkan ketahanan, kerja keras, dan keberanian menghadapi proses panjang.</p>
+                </div>
+              </article>
+              <article class="doc-reel-card keunikan-slide-card">
+                <img loading="lazy" decoding="async" src="assets/images/banyuwangi/GandrungSewu.webp" alt="Gandrung Sewu">
+                <div>
+                  <span>BUDAYA & SENI</span>
+                  <h3>Gandrung Sewu</h3>
+                  <p>Gandrung Sewu menjadi simbol Banyuwangi yang merayakan persatuan. Ribuan penari bergerak dalam satu
+                    irama, mengingatkan bahwa pendidikan juga membutuhkan kolaborasi, rasa hormat, dan identitas budaya.</p>
+                </div>
+              </article>
+              <article class="doc-reel-card keunikan-slide-card">
+                <img loading="lazy" decoding="async" src="assets/images/banyuwangi/Watudodol.webp" alt="Watu Dodol">
+                <div>
+                  <span>KEKUATAN & ALAM</span>
+                  <h3>Watu Dodol</h3>
+                  <p>Watu Dodol berdiri sebagai penanda gerbang Banyuwangi yang tegas. Dari sana saya belajar tentang
+                    prinsip, keteguhan, dan kemampuan menjaga arah meskipun perubahan terus datang.</p>
+                </div>
+              </article>
+            </div>
+            <div class="doc-reel-controls keunikan-reel-controls">
+              <button type="button" class="doc-reel-btn" data-doc-prev aria-label="Keunikan sebelumnya"><i class="fas fa-arrow-left"></i></button>
+              <div class="doc-reel-dots">
+                <button class="active" type="button" data-doc-dot="0" aria-label="Tampilkan keunikan 1"></button>
+                <button type="button" data-doc-dot="1" aria-label="Tampilkan keunikan 2"></button>
+                <button type="button" data-doc-dot="2" aria-label="Tampilkan keunikan 3"></button>
+              </div>
+              <button type="button" class="doc-reel-btn" data-doc-next aria-label="Keunikan berikutnya"><i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ARTEFAK SECTION
+       ========================================== -->
+  <section class="artefak-section" id="artefak">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Artefak Pembelajaran</h2>
+        <p class="text-muted">Dokumentasi sistematis perjalanan PPG dalam tiga siklus pembelajaran.</p>
+      </div>
+
+      <div class="artefak-container-premium">
+        <!-- Siklus 1 -->
+        <div class="artefak-card-premium" id="siklus1" data-aos="fade-up">
+          <div class="card-header-main">
+            <span class="cycle-num">01</span>
+            <h3>Siklus Pembelajaran <span>Satu</span></h3>
+          </div>
+          <div class="artefak-overview-premium">
+            <p>Siklus pertama menjadi pijakan awal untuk merancang pembelajaran, menguji praktik terbimbing, dan membaca kebutuhan peserta didik melalui dokumentasi serta refleksi dasar.</p>
+            <div class="artefak-highlights">
+              <span><i class="fas fa-file-signature"></i> Modul Ajar</span>
+              <span><i class="fas fa-video"></i> Dokumentasi</span>
+              <span><i class="fas fa-clipboard-check"></i> Refleksi</span>
+            </div>
+            <a href="siklus1.html" class="artefak-item-premium artefak-entry-link">
+              <div class="item-icon"><i class="fas fa-door-open"></i></div>
+              <div class="item-info">
+                <h4>Masuk ke Siklus 1</h4>
+                <p>Lihat semua modul, dokumentasi, dan refleksi dalam satu halaman.</p>
+              </div>
+              <div class="item-arrow"><i class="fas fa-chevron-right"></i></div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Siklus 2 -->
+        <div class="artefak-card-premium" id="siklus2" data-aos="fade-up">
+          <div class="card-header-main">
+            <span class="cycle-num">02</span>
+            <h3>Siklus Pembelajaran <span>Dua</span></h3>
+          </div>
+          <div class="artefak-overview-premium">
+            <p>Siklus kedua berfokus pada pengembangan strategi dari hasil evaluasi sebelumnya, sehingga praktik pembelajaran menjadi lebih adaptif, terarah, dan responsif terhadap kelas.</p>
+            <div class="artefak-highlights">
+              <span><i class="fas fa-file-signature"></i> Modul Ajar</span>
+              <span><i class="fas fa-video"></i> Dokumentasi</span>
+              <span><i class="fas fa-clipboard-check"></i> Refleksi</span>
+            </div>
+            <a href="siklus2.html" class="artefak-item-premium artefak-entry-link">
+              <div class="item-icon"><i class="fas fa-door-open"></i></div>
+              <div class="item-info">
+                <h4>Masuk ke Siklus 2</h4>
+                <p>Telusuri pengembangan modul, dokumentasi praktik, dan hasil refleksi.</p>
+              </div>
+              <div class="item-arrow"><i class="fas fa-chevron-right"></i></div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Siklus 3 -->
+        <div class="artefak-card-premium" id="siklus3" data-aos="fade-up">
+          <div class="card-header-main">
+            <span class="cycle-num">03</span>
+            <h3>Siklus Pembelajaran <span>Tiga</span></h3>
+          </div>
+          <div class="artefak-overview-premium">
+            <p>Siklus ketiga diarahkan sebagai ruang penyempurnaan akhir, merangkum transformasi pembelajaran, capaian praktik, dan rencana tindak lanjut sebagai calon pendidik.</p>
+            <div class="artefak-highlights">
+              <span><i class="fas fa-file-signature"></i> Modul Ajar</span>
+              <span><i class="fas fa-video"></i> Dokumentasi</span>
+              <span><i class="fas fa-clipboard-check"></i> Refleksi</span>
+            </div>
+            <a href="siklus3.html" class="artefak-item-premium artefak-entry-link">
+              <div class="item-icon"><i class="fas fa-door-open"></i></div>
+              <div class="item-info">
+                <h4>Masuk ke Siklus 3</h4>
+                <p>Buka halaman finalisasi pembelajaran dan rencana tindak lanjut.</p>
+              </div>
+              <div class="item-arrow"><i class="fas fa-chevron-right"></i></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       LAMPIRAN SECTION
+       ========================================== -->
+  <section class="lampiran" id="lampiran">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Lampiran</h2>
+        <p class="text-muted">Instrumen penilaian resmi dari guru pamong selama 3 siklus PPL Terbimbing.</p>
+      </div>
+      <div class="lampiran-container-premium" data-aos="fade-up">
+        <!-- Lampiran 7: Penilaian Penyusunan Perangkat Pembelajaran -->
+        <div class="lampiran-card-wrapper">
+          <div class="lampiran-card-premium">
+            <div class="lampiran-icon-box">
+              <i class="fas fa-file-signature"></i>
+            </div>
+            <div class="lampiran-info-main">
+              <h3>Lampiran 7 — Penilaian Penyusunan Perangkat Pembelajaran</h3>
+              <p>Instrumen penilaian dari guru pamong terhadap kualitas penyusunan perangkat pembelajaran (RPP/modul ajar) yang telah dirancang selama 3 siklus PPL Terbimbing, meliputi kelengkapan komponen, kesesuaian tujuan, dan ketepatan asesmen.</p>
+              <div class="lampiran-meta">
+                <span><i class="fas fa-calendar-alt"></i> Tahun 2026</span>
+                <span><i class="fas fa-file-alt"></i> PDF Document</span>
+                <span><i class="fas fa-layer-group"></i> Siklus 1–3</span>
+              </div>
+            </div>
+            <button type="button" class="btn-lampiran-action premium-pdf-alert" data-doc="Lampiran 7 — Penilaian Penyusunan Perangkat Pembelajaran" data-file="assets/documents/penilaian/penilaian_rpp_siklus_1.pdf">
+              <span>Buka Dokumen</span>
+              <i class="fas fa-external-link-alt"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Lampiran 8: Penilaian Praktik Mengajar -->
+        <div class="lampiran-card-wrapper">
+          <div class="lampiran-card-premium">
+            <div class="lampiran-icon-box">
+              <i class="fas fa-chalkboard-teacher"></i>
+            </div>
+            <div class="lampiran-info-main">
+              <h3>Lampiran 8 — Penilaian Praktik Mengajar</h3>
+              <p>Instrumen penilaian dari guru pamong terhadap pelaksanaan praktik mengajar di kelas selama 3 siklus, meliputi penguasaan materi, pengelolaan kelas, penggunaan media, interaksi dengan siswa, dan refleksi pasca-mengajar.</p>
+              <div class="lampiran-meta">
+                <span><i class="fas fa-calendar-alt"></i> Tahun 2026</span>
+                <span><i class="fas fa-file-alt"></i> PDF Document</span>
+                <span><i class="fas fa-layer-group"></i> Siklus 1–3</span>
+              </div>
+            </div>
+            <button type="button" class="btn-lampiran-action premium-pdf-alert" data-doc="Lampiran 8 — Penilaian Praktik Mengajar" data-file="assets/documents/penilaian/penilaian_rpp_siklus_1.pdf">
+              <span>Buka Dokumen</span>
+              <i class="fas fa-external-link-alt"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MODEL GURU SECTION
+       ========================================== -->
+  <section class="model-guru" id="model-guru">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Model Guru Yang Dituju</h2>
+        <p class="text-muted">Misi, kompetensi, dan karakter yang ingin dibangun menuju guru profesional.</p>
+      </div>
+      <div class="model-guru-cinematic" data-aos="zoom-in">
+        <div class="model-guru-overlay-bg"></div>
+        <div class="model-guru-glass-card model-guru-tabs-card">
+            
+            <div class="analysis-tabs-wrapper model-guru-tabs">
+                <div class="analysis-tab-nav model-guru-tab-nav">
+                    <button class="analysis-tab-btn active" data-target="misi">Misi Saya</button>
+                    <button class="analysis-tab-btn" data-target="kompetensi">Kompetensi Utama</button>
+                    <button class="analysis-tab-btn" data-target="karakter">Karakter Guru</button>
+                    <button class="analysis-tab-btn" data-target="pedoman">Pedoman</button>
+                </div>
+                
+                <div class="analysis-tab-content-container">
+                    <div class="analysis-tab-pane active" id="misi">
+                        <div class="model-guru-centered-pane">
+                            <div class="model-guru-header model-guru-header-centered">
+                                <i class="fas fa-bullseye model-guru-icon"></i>
+                                <h3 class="model-guru-heading">Misi Saya Sebagai Guru</h3>
+                            </div>
+                            <p class="model-guru-lead">
+                                Misi saya adalah menjadi guru PJOK yang <strong class="text-bright">adaptif, inspiratif, dan berpusat pada siswa</strong> — 
+                                seorang pendidik yang tidak hanya mentransfer ilmu, tetapi juga menjadi fasilitator bagi penemuan diri 
+                                siswa. Saya ingin menciptakan lingkungan belajar yang aman, inklusif, dan menyenangkan, di mana setiap 
+                                siswa merasa dihargai terlepas dari tingkat kemampuan motoriknya.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="analysis-tab-pane" id="kompetensi">
+                        <div class="model-guru-header model-guru-header-compact">
+                            <i class="fas fa-medal model-guru-icon"></i>
+                            <h3 class="model-guru-heading">4 Kompetensi Utama</h3>
+                        </div>
+                        <div class="model-guru-competency-grid">
+                            <div class="model-guru-competency-card">
+                                <strong class="model-guru-competency-title">1. Pedagogik</strong>
+                                <p class="model-guru-competency-text">Menguasai strategi pembelajaran diferensiasi, merancang asesmen formatif variatif, dan mengintegrasikan teknologi visual untuk memperjelas konsep gerak.</p>
+                            </div>
+                            <div class="model-guru-competency-card">
+                                <strong class="model-guru-competency-title">2. Profesional</strong>
+                                <p class="model-guru-competency-text">Mendalami ilmu keolahragaan berkelanjutan, mengikuti perkembangan kurikulum merdeka, dan mengembangkan modul ajar yang kontekstual.</p>
+                            </div>
+                            <div class="model-guru-competency-card">
+                                <strong class="model-guru-competency-title">3. Sosial</strong>
+                                <p class="model-guru-competency-text">Membangun komunikasi efektif dengan siswa dan komunitas sekolah, serta menggunakan pendekatan tutor sebaya dan kolaborasi kelompok.</p>
+                            </div>
+                            <div class="model-guru-competency-card">
+                                <strong class="model-guru-competency-title">4. Kepribadian</strong>
+                                <p class="model-guru-competency-text">Menjadi teladan dalam kedisiplinan dan sportivitas. Menunjukkan integritas dan konsistensi antara ajaran dengan perilaku sehari-hari.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="analysis-tab-pane" id="karakter">
+                        <div class="model-guru-centered-pane">
+                            <div class="model-guru-header model-guru-header-centered">
+                                <i class="fas fa-heart model-guru-icon"></i>
+                                <h3 class="model-guru-heading">Karakter Guru Yang Dituju</h3>
+                            </div>
+                            <p class="model-guru-lead">
+                                Guru yang <strong class="text-ice">sabar</strong> dalam membimbing, <strong class="text-ice">tangguh</strong> menghadapi tantangan kelas, 
+                                <strong class="text-ice">reflektif</strong> dalam mengevaluasi diri, <strong class="text-ice">empatik</strong> terhadap keberagaman siswa, 
+                                dan <strong class="text-ice">inovatif</strong> dalam merancang pengalaman belajar. Saya percaya bahwa karakter guru yang 
+                                kuat akan membentuk karakter siswa yang kuat pula.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="analysis-tab-pane" id="pedoman">
+                        <div class="model-guru-quote-pane">
+                            <i class="fas fa-quote-left model-guru-quote-icon"></i>
+                            <p class="ki-hadjar model-guru-quote">
+                                "Ing Ngarsa Sung Tuladha, Ing Madya Mangun Karsa, Tut Wuri Handayani"
+                            </p>
+                            <span class="author-tag model-guru-author">— Ki Hadjar Dewantara (1922)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CLOSING FOOTER
+       ========================================== -->
+  <footer class="closing-section footer" id="penutup">
+    <div class="container">
+      <div class="closing-card footer-closing-card" data-aos="fade-up">
+        <div class="closing-orbit closing-orbit-one"></div>
+        <div class="closing-orbit closing-orbit-two"></div>
+        <span class="closing-kicker">PENUTUP</span>
+        <h2>Refleksi Akhir</h2>
+        <p>
+          E-portofolio ini merangkum proses belajar yang terus bergerak: dari merancang modul, menjalankan praktik,
+          membaca respons peserta didik, hingga merefleksikan perbaikan di setiap siklus. Setiap bagian menjadi catatan
+          perkembangan untuk mengajar dengan lebih sadar, adaptif, dan bermakna.
+        </p>
+        <p class="closing-quote">
+          "Dokumentasi terbaik bukan hanya menyimpan hasil, tetapi menunjukkan bagaimana proses mengajar terus diperbaiki."
+        </p>
+        <div class="closing-actions">
+          <a href="#home">Kembali ke Beranda</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Back to Top Button -->
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <i class="fas fa-chevron-up"></i>
+    <svg class="progress-ring" width="50" height="50">
+      <circle class="progress-ring__circle" stroke="var(--primary)" stroke-width="3" fill="transparent" r="22" cx="25"
+        cy="25" />
+    </svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
